@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b0b">
+  <meta name="description" content="Aureon Capital Realty — expert guidance in residential and commercial property, buying, selling, rentals, leasing and real estate investments in Pune.">
+  <title>Aureon Capital Realty | Your Vision. Our Realty Expertise.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090b0b;--panel:#111515;--panel2:#171d1b;--text:#f3f4ef;--muted:#a0aaa3;--green:#a6c7a7;--line:rgba(255,255,255,.12);--gold:#c9b58a;--max:1240px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.6}body.lock{overflow:hidden}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{color:var(--green);text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;font-weight:700}.section{padding:110px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.section h2{font:600 clamp(2.2rem,5vw,4.4rem)/1.08 Manrope,sans-serif;letter-spacing:-.055em;margin:12px 0 0;max-width:720px}.section-head p{max-width:390px;color:var(--muted);margin:0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 21px;border:1px solid rgba(255,255,255,.35);border-radius:2px;text-transform:uppercase;letter-spacing:.12em;font-size:.7rem;font-weight:700;transition:.3s}.btn:hover{background:var(--green);color:#0a100d;border-color:var(--green);transform:translateY(-2px)}.btn.fill{background:var(--green);color:#0a100d;border-color:var(--green)}.btn.fill:hover{background:#c4d9c3}.arrow{font-size:1rem}
+    /* intro */
+    .intro{position:fixed;inset:0;z-index:1000;background:#080a09;display:grid;place-items:center;transition:opacity .8s ease,visibility .8s ease}.intro.hide{opacity:0;visibility:hidden}.intro-inner{text-align:center;animation:rise 1.2s both}.intro-mark{width:64px;height:64px;border:1px solid var(--gold);display:grid;place-items:center;margin:0 auto 22px;color:var(--gold);font:600 1.45rem Manrope;transform:rotate(45deg)}.intro-mark span{transform:rotate(-45deg)}.intro-name{font:600 clamp(1.5rem,4vw,2.7rem) Manrope;letter-spacing:.19em}.intro-sub{color:var(--muted);font-size:.65rem;letter-spacing:.32em;text-transform:uppercase;margin-top:12px}.intro-line{height:1px;width:150px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px auto 0;animation:expand 1.6s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}@keyframes expand{from{width:0}to{width:150px}}
+    /* nav + hero */
+    .nav{height:88px;position:fixed;z-index:50;top:0;left:0;right:0;border-bottom:1px solid transparent;transition:.3s;background:linear-gradient(180deg,rgba(4,7,6,.72),transparent)}.nav.scrolled{background:rgba(8,11,10,.94);backdrop-filter:blur(16px);border-color:var(--line)}.nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:39px;height:39px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:600 1rem Manrope;transform:rotate(45deg)}.brand-mark span{transform:rotate(-45deg)}.brand-text strong{display:block;font:700 .9rem Manrope;letter-spacing:.12em}.brand-text small{display:block;color:var(--muted);font-size:.56rem;letter-spacing:.24em}.links{display:flex;gap:30px;align-items:center}.links a{font-size:.75rem;color:#d5dbd5;transition:.2s}.links a:hover{color:var(--green)}.nav-cta{margin-left:12px}.menu-btn{display:none;background:none;color:white;border:0;font-size:1.7rem}.hero{height:100svh;min-height:700px;position:relative;overflow:hidden;display:flex;align-items:end}.hero-media{position:absolute;inset:0;background:#131a17}.hero-media iframe{position:absolute;left:50%;top:50%;width:177.78vh;height:56.25vw;min-width:100%;min-height:100%;transform:translate(-50%,-50%);pointer-events:none;filter:brightness(.56) saturate(.72)}.hero-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,8,6,.82),rgba(4,8,6,.2) 70%),linear-gradient(0deg,#090b0b 0%,transparent 45%)}.hero-content{position:relative;z-index:2;padding:190px 0 105px;max-width:850px}.hero-kicker{display:flex;align-items:center;gap:14px;color:var(--green);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase}.hero-kicker:before{content:"";width:38px;height:1px;background:var(--green)}.hero h1{font:500 clamp(3.3rem,8vw,7.8rem)/.99 Manrope;letter-spacing:-.075em;margin:24px 0}.hero h1 em{font-style:normal;color:var(--green)}.hero-desc{max-width:560px;color:#d1d7d1;font-size:1.05rem}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.hero-bottom{position:absolute;right:24px;bottom:46px;z-index:2;writing-mode:vertical-rl;color:#c1c9c2;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase}.scroll-cue{position:absolute;left:50%;bottom:28px;z-index:2;color:#b7c0b8;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;transform:translateX(-50%)}
+    /* intro strip */
+    .trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0d1110}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}.trust-item{padding:28px 22px;border-right:1px solid var(--line)}.trust-item:first-child{padding-left:0}.trust-item:last-child{border:0}.trust-item strong{display:block;font:600 1.55rem Manrope}.trust-item span{color:var(--muted);font-size:.75rem}
+    /* about */
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.about-visual{min-height:590px;position:relative;background:#151b18;overflow:hidden}.about-visual img{width:100%;height:590px;object-fit:cover;filter:brightness(.76)}.about-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.45),transparent 55%)}.visual-caption{position:absolute;z-index:2;bottom:28px;left:30px;color:white;font:500 1.2rem Manrope}.about-copy p{color:var(--muted);margin:24px 0}.about-note{border-left:1px solid var(--gold);padding:8px 0 8px 22px;margin:30px 0;color:#dce2db;font:500 1.15rem Manrope}
+    /* services */
+    .services{background:#0e1211}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.service{padding:32px;min-height:230px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:.35s}.service:hover{background:#18211c}.service-num{color:var(--gold);font-size:.7rem;letter-spacing:.16em}.service h3{font:600 1.3rem Manrope;margin:38px 0 10px}.service p{color:var(--muted);font-size:.88rem;margin:0}
+    /* properties */
+    .filters{display:flex;gap:9px;flex-wrap:wrap}.filter{background:transparent;border:1px solid var(--line);color:#b9c1ba;padding:9px 15px;font-size:.68rem;text-transform:uppercase;letter-spacing:.1em}.filter.active,.filter:hover{background:var(--green);color:#0a100d;border-color:var(--green)}.property-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.property-card{background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:.35s}.property-card:hover{transform:translateY(-6px);border-color:rgba(166,199,167,.55)}.property-image{height:265px;position:relative;overflow:hidden}.property-image img{width:100%;height:100%;object-fit:cover;transition:.7s}.property-card:hover img{transform:scale(1.06)}.badge{position:absolute;top:16px;left:16px;background:rgba(8,12,10,.82);padding:7px 10px;color:var(--green);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase}.property-info{padding:22px}.property-info small{color:var(--green);font-size:.65rem;letter-spacing:.13em;text-transform:uppercase}.property-info h3{font:600 1.25rem Manrope;margin:8px 0}.property-info p{color:var(--muted);font-size:.82rem;margin:0}.property-meta{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:20px;padding-top:15px;color:#c5cdc5;font-size:.72rem}.property-note{color:var(--muted);font-size:.72rem;margin-top:20px}
+    /* process + contact */
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;margin-top:50px}.step{border-top:1px solid var(--gold);padding-top:20px}.step span{color:var(--gold);font-size:.7rem;letter-spacing:.15em}.step h3{font:600 1.15rem Manrope;margin:22px 0 8px}.step p{color:var(--muted);font-size:.82rem}
+    .contact{background:#111715}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:10%}.contact-copy p{color:var(--muted);max-width:440px}.contact-detail{margin-top:30px;display:grid;gap:16px;color:#d9e0d9;font-size:.9rem}.contact-detail span{color:var(--muted);font-size:.68rem;display:block;letter-spacing:.12em;text-transform:uppercase}.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}.field label{font-size:.68rem;color:#b9c3ba;letter-spacing:.1em;text-transform:uppercase}.field input,.field select,.field textarea{width:100%;background:#0b100e;border:1px solid var(--line);padding:14px;color:white;outline:none;border-radius:0}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green)}.field textarea{min-height:120px;resize:vertical}.form .btn{grid-column:1/-1;justify-self:start}.form-status{grid-column:1/-1;color:var(--green);font-size:.85rem;min-height:22px}
+    footer{padding:35px 0;background:#080a09;border-top:1px solid var(--line)}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-copy{color:var(--muted);font-size:.72rem}.footer-links{display:flex;gap:20px;color:#c3ccc4;font-size:.75rem}.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+    .wa{position:fixed;right:22px;bottom:22px;z-index:40;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#a6c7a7;color:#07100a;font-size:1.4rem;box-shadow:0 8px 30px #0008}
+    @media(max-width:900px){.links{gap:17px}.links a{font-size:.68rem}.nav-cta{display:none}.about-grid{gap:5%}.about-visual,.about-visual img{min-height:490px;height:490px}.property-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{gap:5%}}
+    @media(max-width:700px){.wrap{width:min(100% - 36px,var(--max))}.section{padding:78px 0}.section-head{display:block}.section-head p{margin-top:20px}.nav{height:72px}.menu-btn{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;background:#0b100e;padding:20px 24px 26px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.links.open{display:flex}.links a{padding:13px 0;border-bottom:1px solid var(--line);font-size:.82rem}.links .nav-cta{display:inline-flex;margin:16px 0 0}.hero{min-height:740px}.hero-content{padding:160px 0 120px}.hero h1{font-size:clamp(3.1rem,15vw,5.4rem)}.hero-desc{font-size:.92rem}.hero-bottom{display:none}.scroll-cue{left:18px;transform:none}.trust-grid{grid-template-columns:1fr 1fr}.trust-item{padding:20px 12px;border-bottom:1px solid var(--line)}.trust-item:first-child{padding-left:12px}.trust-item:nth-child(2){border-right:0}.trust-item:nth-child(3){padding-left:12px;border-bottom:0}.trust-item:nth-child(4){border:0;border-left:1px solid var(--line)}.trust-item strong{font-size:1.25rem}.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.about-visual,.about-visual img{height:390px;min-height:390px}.service-grid{grid-template-columns:1fr 1fr}.service{padding:22px;min-height:210px}.service h3{margin-top:28px;font-size:1.05rem}.property-grid{grid-template-columns:1fr}.property-image{height:245px}.process-grid{grid-template-columns:1fr 1fr;gap:30px 18px}.form{grid-template-columns:1fr}.field.full,.form .btn,.form-status{grid-column:1}.footer-inner{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}.wa{right:15px;bottom:15px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body class="lock">
+  <div class="intro" id="intro" aria-label="Aureon Capital Realty intro">
+    <div class="intro-inner">
+      <div class="intro-mark"><span>A</span></div>
+      <div class="intro-name">AUREON</div>
+      <div class="intro-sub">Capital Realty</div>
+      <div class="intro-line"></div>
+    </div>
+  </div>
+
+  <header class="nav" id="navbar">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home" aria-label="Aureon Capital Realty home">
+        <div class="brand-mark"><span>A</span></div>
+        <div class="brand-text"><strong>AUREON</strong><small>CAPITAL REALTY</small></div>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="links" id="navLinks">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#properties">Properties</a><a href="#process">Our Approach</a><a href="#contact">Contact</a>
+        <a class="btn nav-cta" href="#contact">Enquire Now <span class="arrow">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <iframe src="https://www.youtube-nocookie.com/embed/rhq5NlhWkkM?autoplay=1&mute=1&controls=0&loop=1&playlist=rhq5NlhWkkM&modestbranding=1&playsinline=1&rel=0"
+          title="Real estate property film" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <div class="wrap hero-content">
+        <div class="hero-kicker">Real estate advisory · Pune, India</div>
+        <h1>More than property.<br><em>We create</em><br>possibilities.</h1>
+        <p class="hero-desc">Thoughtful real estate guidance for the next place you call home, the next space you build, and the next investment you make.</p>
+        <div class="hero-actions"><a class="btn fill" href="#properties">Explore properties <span class="arrow">↗</span></a><a class="btn" href="#contact">Speak to an advisor</a></div>
+      </div>
+      <div class="hero-bottom">Your vision. Our realty expertise.</div><a class="scroll-cue" href="#about">Scroll to discover ↓</a>
+    </section>
+
+    <div class="trust-strip">
+      <div class="wrap trust-grid">
+        <div class="trust-item"><strong>8+ Years</strong><span>Real estate experience</span></div>
+        <div class="trust-item"><strong>360°</strong><span>Property guidance</span></div>
+        <div class="trust-item"><strong>India + NRI</strong><span>Client assistance</span></div>
+        <div class="trust-item"><strong>5.0 ★</strong><span>Google business rating*</span></div>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-visual reveal">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Contemporary luxury home architecture" loading="lazy">
+          <div class="visual-caption">A considered approach to every address.</div>
+        </div>
+        <div class="about-copy reveal">
+          <div class="eyebrow">01 / About Aureon</div>
+          <h2>Realty expertise.<br><span style="color:var(--green)">Built around you.</span></h2>
+          <p>Founded on the vision of an entrepreneur with 8+ years of real estate experience, Aureon Capital Realty offers expert guidance across residential and commercial properties, new launches, buying, selling, rentals, leasing and real estate investments.</p>
+          <p>Driven by market insights, trusted relationships and NRI client expertise, we help turn property aspirations into informed opportunities.</p>
+          <div class="about-note">“Your Vision. Our Realty Expertise.”</div>
+          <a class="btn" href="#contact">Get to know us <span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="eyebrow">02 / What we do</div><h2>Every move deserves<br>the right guidance.</h2></div><p>From finding the right address to making a considered investment, we bring clarity to every step of your property journey.</p></div>
+        <div class="service-grid">
+          <article class="service reveal"><span class="service-num">01 / RESIDENTIAL</span><h3>Residential Properties</h3><p>Explore homes and living spaces aligned with your lifestyle and priorities.</p></article>
+          <article class="service reveal"><span class="service-num">02 / COMMERCIAL</span><h3>Commercial Properties</h3><p>Find workspaces and commercial opportunities for your business goals.</p></article>
+          <article class="service reveal"><span class="service-num">03 / NEW LAUNCHES</span><h3>New Launches</h3><p>Get guidance on new developments and upcoming property opportunities.</p></article>
+          <article class="service reveal"><span class="service-num">04 / BUY & SELL</span><h3>Buying & Selling</h3><p>Navigate the buying and selling process with informed, practical support.</p></article>
+          <article class="service reveal"><span class="service-num">05 / RENT & LEASE</span><h3>Rentals & Leasing</h3><p>Connect with suitable rental and leasing options for your requirements.</p></article>
+          <article class="service reveal"><span class="service-num">06 / INVESTMENTS</span><h3>Real Estate Investments</h3><p>Evaluate property opportunities with a focus on your investment objectives.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="properties">
+      <div class="wrap">
+        <div class="section-head reveal"><div><div class="eyebrow">03 / Property collection</div><h2>Find a space that<br>moves you forward.</h2></div><div class="filters" role="group" aria-label="Filter sample properties"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="residential">Residential</button><button class="filter" data-filter="commercial">Commercial</button></div></div>
+        <div class="property-grid">
+          <article class="property-card reveal" data-category="residential"><div class="property-image"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Modern apartment living space" loading="lazy"><span class="badge">Residential · Sample</span></div><div class="property-info"><small>1 / Residential</small><h3>Thoughtful city living</h3><p>1, 2 & 3 BHK options · Pune</p><div class="property-meta"><span>For sale / rent</span><span>Enquire ↗</span></div></div></article>
+          <article class="property-card reveal" data-category="residential"><div class="property-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Contemporary residential property" loading="lazy"><span class="badge">Residential · Sample</span></div><div class="property-info"><small>2 / Residential</small><h3>Modern family residences</h3><p>Comfort-led homes · Pune</p><div class="property-meta"><span>For sale / rent</span><span>Enquire ↗</span></div></div></article>
+          <article class="property-card reveal" data-category="commercial"><div class="property-image"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" alt="Contemporary commercial office interior" loading="lazy"><span class="badge">Commercial · Sample</span></div><div class="property-info"><small>3 / Commercial</small><h3>Workspaces with purpose</h3><p>Office & commercial spaces · Pune</p><div class="property-meta"><span>Lease / purchase</span><span>Enquire ↗</span></div></div></article>
+        </div>
+        <p class="property-note">*Images and property cards are illustrative placeholders, not verified live listings. Contact Aureon for current availability, pricing and details.</p>
+      </div>
+    </section>
+
+    <section class="section" id="process" style="background:#0e1211">
+      <div class="wrap">
+        <div class="eyebrow reveal">04 / Our approach</div><h2 class="reveal" style="font:600 clamp(2.2rem,5vw,4.4rem)/1.08 Manrope;letter-spacing:-.055em;margin:12px 0;max-width:750px">Clear steps. Confident decisions.</h2>
+        <div class="process-grid">
+          <div class="step reveal"><span>STEP 01</span><h3>Understand</h3><p>We listen to your goals, budget, preferred location and timeline.</p></div>
+          <div class="step reveal"><span>STEP 02</span><h3>Shortlist</h3><p>We help identify options that align with your requirements.</p></div>
+          <div class="step reveal"><span>STEP 03</span><h3>Evaluate</h3><p>Review property details and take the time to make an informed choice.</p></div>
+          <div class="step reveal"><span>STEP 04</span><h3>Move forward</h3><p>Get guidance as you progress towards your property decision.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy reveal"><div class="eyebrow">05 / Start a conversation</div><h2>Let's find your<br><span style="color:var(--green)">next possibility.</span></h2><p>Tell us what you are looking for. Our team will get back to you to understand your property requirements.</p>
+          <div class="contact-detail"><div><span>Location</span>Kharadi, Pune, Maharashtra</div><div><span>Email</span><a href="mailto:info@aureoncapitalrealty.com">info@aureoncapitalrealty.com</a></div><div><span>Website</span><a href="https://aureoncapitalrealty.com/" target="_blank" rel="noopener">aureoncapitalrealty.com ↗</a></div></div>
+        </div>
+        <form class="form reveal" id="enquiryForm">
+          <div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Full name"></div>
+          <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
+          <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="+91"></div>
+          <div class="field"><label for="interest">I am interested in</label><select id="interest" name="interest"><option>Buying a property</option><option>Selling a property</option><option>Renting a property</option><option>Leasing a property</option><option>Commercial property</option><option>Investment opportunities</option><option>NRI assistance</option></select></div>
+          <div class="field full"><label for="message">Tell us about your requirement</label><textarea id="message" name="message" placeholder="Preferred location, property type, budget..."></textarea></div>
+          <button class="btn fill" type="submit">Send enquiry <span class="arrow">↗</span></button>
+          <div class="form-status" id="formStatus" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><a class="brand" href="#home"><div class="brand-mark"><span>A</span></div><div class="brand-text"><strong>AUREON</strong><small>CAPITAL REALTY</small></div></a><div class="footer-copy">© <span id="year"></span> Aureon Capital Realty. All rights reserved.</div><div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a></div></div></footer>
+  <a class="wa" id="whatsappLink" href="https://wa.me/?text=Hello%20Aureon%20Capital%20Realty%2C%20I%20would%20like%20to%20enquire%20about%20a%20property." target="_blank" rel="noopener" aria-label="WhatsApp enquiry">✆</a>
+
+  <script>
+    // Brand intro: short, smooth reveal before the homepage.
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('intro').classList.add('hide');
+        document.body.classList.remove('lock');
+      }, 1700);
+    });
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 30));
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? '×' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); menuBtn.textContent='☰';
+    }));
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+      if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}
+    }), {threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    document.querySelectorAll('.filter').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter').forEach(b => b.classList.remove('active')); btn.classList.add('active');
+      document.querySelectorAll('.property-card').forEach(card => {
+        card.style.display = btn.dataset.filter === 'all' || card.dataset.category === btn.dataset.filter ? '' : 'none';
+      });
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Front-end enquiry opens the visitor's email app; no backend is configured.
+    document.getElementById('enquiryForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const f = new FormData(e.target);
+      const subject = encodeURIComponent('Website enquiry — Aureon Capital Realty');
+      const body = encodeURIComponent(
+        `Name: ${f.get('name')}\\nEmail: ${f.get('email')}\\nPhone: ${f.get('phone') || 'Not provided'}\\nInterest: ${f.get('interest')}\\n\\nRequirement:\\n${f.get('message') || 'Not provided'}`
+      );
+      document.getElementById('formStatus').textContent = 'Opening your email app to send the enquiry…';
+      window.location.href = `mailto:info@aureoncapitalrealty.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
